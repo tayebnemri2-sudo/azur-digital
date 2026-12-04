@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Remplacer le domaine par le vrai le jour de la mise en ligne.
+<!-- Adresse actuelle : azuredigital.netlify.app. À changer le jour où un nom de domaine est pris.
      Les mentions légales, la confidentialité et les démos sont en noindex : elles n'y figurent pas. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.azur-digital.example/</loc>
+    <loc>https://azuredigital.netlify.app/</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
 </urlset>

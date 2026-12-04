@@ -3,5 +3,5 @@
 User-agent: *
 Allow: /
 
-# Remplacer le domaine par le vrai le jour de la mise en ligne
-Sitemap: https://www.azur-digital.example/sitemap.xml
+# Adresse actuelle : azuredigital.netlify.app (à changer avec un nom de domaine)
+Sitemap: https://azuredigital.netlify.app/sitemap.xml

@@ -1,4 +1,4 @@
-# Azur Digital — site vitrine
+# Azur Digital — site vitrine.
 
 Site one-page : accueil (ardoise azur), Services, Démonstrations, Méthode, À propos, Contact, pied de page.
 Pages annexes : `mentions-legales.html`, `confidentialite.html`.

@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Adresse actuelle : azuredigital.netlify.app. À changer le jour où un nom de domaine est pris.
+<!-- Remplacer le domaine par le vrai le jour de la mise en ligne.
      Les mentions légales, la confidentialité et les démos sont en noindex : elles n'y figurent pas. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://azuredigital.netlify.app/</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
+  <url><loc>https://www.kyandigital.fr/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.kyandigital.fr/realisations.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.kyandigital.fr/a-propos.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.kyandigital.fr/devis.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.kyandigital.fr/creation-site-hotel.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.kyandigital.fr/creation-site-restaurant.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://www.kyandigital.fr/creation-site-barbier.html</loc><lastmod>2026-12-05</lastmod></url>
 </urlset>

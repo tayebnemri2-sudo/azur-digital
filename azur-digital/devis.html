@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===== Référencement ===== -->
+  <title>Demander un devis : site web ou chatbot | Kyan Digital</title>
+  <meta name="description" content="Demandez un devis sans engagement pour votre site web, votre chatbot ou vos automatisations. Réponse personnelle de Tayeb Nemri, Mouans-Sartoux.">
+  <!-- APERÇU de la nouvelle version : non indexé tant qu'il n'est pas validé -->
+  <link rel="canonical" href="https://www.kyandigital.fr/devis.html">
+  <meta name="theme-color" content="#02071D">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Partage (Open Graph, X/Twitter) : image 1200 × 630 -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Kyan Digital">
+  <meta property="og:title" content="Demander un devis : site web ou chatbot | Kyan Digital">
+  <meta property="og:description" content="Sites web sur mesure, chatbots et automatisations pour les établissements des Alpes-Maritimes. Basé à Mouans-Sartoux.">
+  <meta property="og:url" content="https://www.kyandigital.fr/devis.html">
+  <meta property="og:image" content="https://www.kyandigital.fr/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kyan Digital : sites web, chatbots et automatisations, Mouans-Sartoux, Alpes-Maritimes">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Connexions ouvertes à l'avance vers les serveurs utilisés plus bas (gagne ~100-300 ms sur mobile) -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="dns-prefetch" href="https://assets.mixkit.co">
+  <link rel="dns-prefetch" href="https://tayebnemri2-sudo.github.io">
+
+  <!-- Polices : Ubuntu (titres) + Geist (texte), Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Ubuntu:wght@400;500;700&display=swap">
+
+  <link rel="stylesheet" href="style.css?v=neige">
+
+  <!-- Défilement doux (Lenis), différé : sans lui, le défilement natif prend le relais -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js" defer></script>
+  <script src="main.js?v=neige" defer></script>
+
+</head>
+
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- =========================================================
+       EN-TÊTE — bandeau sable, filet au défilement
+       ========================================================= -->
+  <header class="site-header" data-state="top">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="Kyan Digital, retour à l'accueil">
+        <picture>
+          <span class="brand__mark"><img class="brand__mono" src="assets/logo/kyan-digital-monogramme-fond-sombre.svg" width="46" height="48" alt=""><span class="brand__name">Kyan <span>Digital</span></span><span class="brand__noel" aria-hidden="true" hidden><svg viewBox="0 0 20 24" width="20" height="24"><path class="noel__star" d="M10 0.5L11.2 3.1L14 3.4L11.9 5.3L12.5 8L10 6.6L7.5 8L8.1 5.3L6 3.4L8.8 3.1Z" fill="#F2C14E"/><path d="M10 6L15.5 13H12.5L17 18.5H3L7.5 13H4.5Z" fill="#3FA66B"/><rect x="8.6" y="18.5" width="2.8" height="4" fill="#8A6A4A"/><circle class="noel__boule" cx="8.6" cy="12" r="1" fill="#6BCBF7"/><circle class="noel__boule" cx="11.8" cy="16" r="1" fill="#F2C14E"/></svg></span></span>
+        </picture>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul role="list">
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="index.html#methode">Méthode</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="btn btn--small btn--primary" href="devis.html"><span class="only-wide">Demander un devis</span><span class="only-narrow">Devis</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="visually-hidden">Menu</span>
+          <span class="menu-toggle__icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu mobile -->
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Navigation mobile">
+      <ul role="list">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="realisations.html">Réalisations</a></li>
+        <li><a href="index.html#methode">Méthode</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="devis.html">Demander un devis</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main id="contenu">
+
+    <section class="page-hero" id="top" aria-labelledby="page-title">
+      <div class="container">
+        <p class="eyebrow">Devis gratuit</p>
+        <h1 class="page-hero__title" id="page-title">Demander un devis</h1>
+        <p class="page-hero__lead">Décrivez votre projet en quelques lignes : je vous réponds personnellement, avec un premier échange sans engagement et un devis clair.</p>
+      </div>
+    </section>
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="code-bg" aria-hidden="true"></div>
+      <div class="container contact__grid">
+        <div class="contact__intro">
+          <p class="eyebrow">Formulaire</p>
+          <h2 class="section-title" id="contact-title">
+            Parlons de <span class="text-gradient">votre projet.</span>
+          </h2>
+          <p class="section-lead">
+            Un site à créer, un chatbot pour votre agence immobilière, des relances à automatiser ?
+            Décrivez votre besoin en quelques lignes, je vous réponds personnellement.
+          </p>
+
+          <!-- Coordonnées. Pour ajouter Instagram, copiez un <li> et mettez par exemple
+               <a href="tel:+33600000000">06 00 00 00 00</a>
+               <a href="mailto:contact@votre-domaine.fr">contact@votre-domaine.fr</a>
+               <a href="https://www.instagram.com/votre-compte" rel="noopener" target="_blank">@votre-compte</a> -->
+          <ul class="contact__list" role="list">
+            <li>
+              <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+              <span><span class="contact__label">Téléphone</span><a href="tel:+33750414068">07 50 41 40 68</a></span>
+            </li>
+            <li>
+              <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+              <span><span class="contact__label">E-mail</span><a href="mailto:tayebnemri.pro@gmail.com">tayebnemri.pro@gmail.com</a></span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form" id="contact-form" novalidate data-endpoint="https://azur-digital-assistant.tayebnemri2.workers.dev/contact" data-mailto="tayebnemri.pro@gmail.com">
+          <div class="field">
+            <label for="cf-name">Nom</label>
+            <input id="cf-name" name="nom" type="text" autocomplete="name" required aria-describedby="cf-name-error">
+            <p class="field__error" id="cf-name-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="cf-email">E-mail</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="cf-email-error">
+            <p class="field__error" id="cf-email-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="5" required aria-describedby="cf-message-hint cf-message-error"></textarea>
+            <p class="field__hint" id="cf-message-hint">Votre activité, votre besoin, vos délais si vous en avez.</p>
+            <p class="field__error" id="cf-message-error" aria-live="polite"></p>
+          </div>
+          <!-- Piège à robots : champ invisible, laissé vide par les humains -->
+          <div class="form__trap" aria-hidden="true">
+            <label for="cf-site">Ne pas remplir</label>
+            <input id="cf-site" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <button class="btn btn--primary form__submit" type="submit">
+            Envoyer le message
+            <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <p class="form__note">
+            Vos informations servent uniquement à vous répondre.
+            <a href="confidentialite.html">Politique de confidentialité</a>
+          </p>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       7. PIED DE PAGE
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="brand" href="index.html" aria-label="Kyan Digital, retour à l'accueil">
+          <span class="brand__mark brand__mark--foot"><img class="brand__mono" src="assets/logo/kyan-digital-monogramme-fond-sombre.svg" width="46" height="48" alt=""><span class="brand__name">Kyan <span>Digital</span></span></span>
+        </a>
+        <p>Sites web, chatbots et automatisations pour les hôtels, les agences immobilières et les restaurants.</p>
+        <p class="site-footer__call">
+          <span>Une question ?</span>
+          <a href="tel:+33750414068">07 50 41 40 68</a>
+        </p>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Plan du site">
+        <p class="site-footer__title">Services</p>
+        <ul role="list">
+          <li><a href="index.html#services">Création de sites web</a></li>
+          <li><a href="realisations.html#demo-chatbot">Chatbots et assistants</a></li>
+          <li><a href="index.html#services">Automatisations</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="devis.html">Demander un devis</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__zones">
+        <p class="site-footer__title">Zones d’intervention</p>
+        <p>Mouans-Sartoux, Cannes, Mougins, Grasse, Antibes, Nice et tout le département des Alpes-Maritimes.</p>
+      </div>
+
+      <div class="site-footer__legal">
+        <p>© 2026 Kyan Digital, Tayeb Nemri, Mouans-Sartoux</p>
+        <ul role="list">
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="confidentialite.html">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       ASSISTANT (bulle de discussion)
+       data-endpoint : l'adresse de la fonction serveur (dossier azur-digital-assistant,
+       déployée sur Cloudflare). Vide = l'assistant propose le téléphone et le formulaire.
+       ========================================================= -->
+  <!-- Fonction de l'assistant en ligne sur Cloudflare (dossier azur-digital-assistant, « npm run deploy »).
+       Le vrai domaine du site doit figurer dans ALLOWED_ORIGINS (wrangler.toml), sinon l'assistant refuse de répondre. -->
+  <div class="assistant" data-endpoint="https://azur-digital-assistant.tayebnemri2.workers.dev/">
+    <button class="assistant__launcher" type="button" aria-expanded="false" aria-controls="assistant-panel">
+      <span class="assistant__launcher-face"><svg class="robot" viewBox="0 0 24 24" aria-hidden="true"><path class="robot__line" d="M12 5.5V3.8M2.8 11v3.4M21.2 11v3.4M10 15.6h4"/><circle class="robot__line" cx="12" cy="2.9" r="1"/><rect class="robot__line" x="4.6" y="5.6" width="14.8" height="12.6" rx="3.2"/><g class="robot__eyes"><circle cx="9.2" cy="11.4" r="1.45"/><circle cx="14.8" cy="11.4" r="1.45"/></g></svg></span>
+      <span class="assistant__launcher-label">Assistant</span>
+    </button>
+    <section class="assistant__panel" id="assistant-panel" role="dialog" aria-label="Assistant Kyan Digital" hidden>
+      <header class="assistant__head">
+        <div class="assistant__id">
+          <span class="assistant__avatar assistant__avatar--lg"><svg class="robot" viewBox="0 0 24 24" aria-hidden="true"><path class="robot__line" d="M12 5.5V3.8M2.8 11v3.4M21.2 11v3.4M10 15.6h4"/><circle class="robot__line" cx="12" cy="2.9" r="1"/><rect class="robot__line" x="4.6" y="5.6" width="14.8" height="12.6" rx="3.2"/><g class="robot__eyes"><circle cx="9.2" cy="11.4" r="1.45"/><circle cx="14.8" cy="11.4" r="1.45"/></g></svg></span>
+          <div>
+            <p class="assistant__title">Assistant Kyan Digital</p>
+            <p class="assistant__status"><span class="assistant__dot" aria-hidden="true"></span>En ligne, répond en quelques secondes</p>
+          </div>
+        </div>
+        <button class="assistant__close" type="button" aria-label="Fermer l'assistant">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </header>
+      <!-- Le message d'accueil s'écrit à la première ouverture (main.js) -->
+      <ol class="assistant__log" role="log" aria-live="polite"></ol>
+      <template id="assistant-robot"><svg class="robot" viewBox="0 0 24 24" aria-hidden="true"><path class="robot__line" d="M12 5.5V3.8M2.8 11v3.4M21.2 11v3.4M10 15.6h4"/><circle class="robot__line" cx="12" cy="2.9" r="1"/><rect class="robot__line" x="4.6" y="5.6" width="14.8" height="12.6" rx="3.2"/><g class="robot__eyes"><circle cx="9.2" cy="11.4" r="1.45"/><circle cx="14.8" cy="11.4" r="1.45"/></g></svg></template>
+      <form class="assistant__form">
+        <label class="visually-hidden" for="assistant-input">Votre message</label>
+        <textarea id="assistant-input" rows="1" maxlength="800" placeholder="Écrivez votre question…" required></textarea>
+        <button class="assistant__send" type="submit" aria-label="Envoyer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+      <p class="assistant__note">Assistant automatique : il peut se tromper. Vos messages sont traités par Anthropic, voir la <a href="confidentialite.html">confidentialité</a>.</p>
+    </section>
+  </div>
+</body>
+</html>

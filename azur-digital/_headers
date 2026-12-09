@@ -1,0 +1,13 @@
+# Réglages d'hébergement (Cloudflare Pages) : sécurité et mise en cache
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  Strict-Transport-Security: max-age=31536000
+
+# Images, logos, polices et vidéos changent rarement : gardés 7 jours par le navigateur
+/assets/*
+  Cache-Control: public, max-age=604800
+/video/*
+  Cache-Control: public, max-age=604800

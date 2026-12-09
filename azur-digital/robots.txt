@@ -1,7 +1,0 @@
-# Kyan Digital : tout le site peut être exploré.
-# Les démos (dossier demos/) restent hors des résultats grâce à leur balise noindex.
-User-agent: *
-Allow: /
-
-# Remplacer le domaine par le vrai le jour de la mise en ligne
-Sitemap: https://www.kyandigital.fr/sitemap.xml

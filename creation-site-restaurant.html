@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===== Référencement ===== -->
+  <title>Site internet pour restaurant, Côte d’Azur | Kyan Digital</title>
+  <meta name="description" content="Site de restaurant sur mesure : carte avec les prix, horaires et réservation de table. Voyez la démo Boutique Restaurant. Alpes-Maritimes.">
+  <link rel="canonical" href="https://kyandigital.fr/creation-site-restaurant">
+  <meta name="theme-color" content="#02071D">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Partage (Open Graph, X/Twitter) : image 1200 × 630 -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Kyan Digital">
+  <meta property="og:title" content="Site internet pour restaurant, Côte d’Azur | Kyan Digital">
+  <meta property="og:description" content="Site de restaurant sur mesure : carte avec les prix, horaires et réservation de table. Voyez la démo Boutique Restaurant. Alpes-Maritimes.">
+  <meta property="og:url" content="https://kyandigital.fr/creation-site-restaurant">
+  <meta property="og:image" content="https://kyandigital.fr/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kyan Digital : sites web, chatbots et automatisations, Mouans-Sartoux, Alpes-Maritimes">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Connexions ouvertes à l'avance vers les serveurs utilisés plus bas (gagne ~100-300 ms sur mobile) -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="dns-prefetch" href="https://assets.mixkit.co">
+  <link rel="dns-prefetch" href="https://tayebnemri2-sudo.github.io">
+
+  <!-- Polices : Ubuntu (titres) + Geist (texte), Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Ubuntu:wght@400;500;700&display=swap">
+
+  <link rel="stylesheet" href="style.css?v=delais">
+
+  <!-- Défilement doux (Lenis), différé : sans lui, le défilement natif prend le relais -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js" defer></script>
+  <script src="main.js?v=neige" defer></script>
+
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://kyandigital.fr/"}, {"@type": "ListItem", "position": 2, "name": "Réalisations", "item": "https://kyandigital.fr/realisations"}, {"@type": "ListItem", "position": 3, "name": "Boutique Restaurant", "item": "https://kyandigital.fr/creation-site-restaurant"}]}
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- =========================================================
+       EN-TÊTE — bandeau sable, filet au défilement
+       ========================================================= -->
+  <header class="site-header" data-state="top">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="Kyan Digital, retour à l'accueil">
+        <picture>
+          <span class="brand__mark"><img class="brand__mono" src="assets/logo/kyan-digital-monogramme-fond-sombre.svg" width="46" height="48" alt=""><span class="brand__name">Kyan <span>Digital</span></span><span class="brand__noel" aria-hidden="true" hidden><svg viewBox="0 0 20 24" width="20" height="24"><path class="noel__star" d="M10 0.5L11.2 3.1L14 3.4L11.9 5.3L12.5 8L10 6.6L7.5 8L8.1 5.3L6 3.4L8.8 3.1Z" fill="#F2C14E"/><path d="M10 6L15.5 13H12.5L17 18.5H3L7.5 13H4.5Z" fill="#3FA66B"/><rect x="8.6" y="18.5" width="2.8" height="4" fill="#8A6A4A"/><circle class="noel__boule" cx="8.6" cy="12" r="1" fill="#6BCBF7"/><circle class="noel__boule" cx="11.8" cy="16" r="1" fill="#F2C14E"/></svg></span></span>
+        </picture>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul role="list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="methode.html">Méthode</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="btn btn--small btn--primary" href="devis.html"><span class="only-wide">Demander un devis</span><span class="only-narrow">Devis</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="visually-hidden">Menu</span>
+          <span class="menu-toggle__icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu mobile -->
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Navigation mobile">
+      <ul role="list">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="realisations.html">Réalisations</a></li>
+        <li><a href="methode.html">Méthode</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="devis.html">Demander un devis</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main id="contenu">
+
+    <section class="page-hero" id="top" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="crumbs" aria-label="Fil d’Ariane"><a href="index.html">Accueil</a> <span aria-hidden="true">/</span> <a href="realisations.html">Réalisations</a> <span aria-hidden="true">/</span> <span aria-current="page">Boutique Restaurant</span></nav>
+        <p class="eyebrow">Réalisation · Restauration</p>
+        <h1 class="page-hero__title" id="page-title">Un site pour restaurant : Boutique Restaurant</h1>
+        <p class="page-hero__lead">Un restaurant imaginaire de cuisine du Sud à Vence, pour montrer ce qu’un site de restaurant doit offrir : l’envie de venir, la carte, les horaires et une table réservée en quelques secondes.</p>
+      </div>
+    </section>
+
+    <section class="section work" id="demonstration" aria-label="Démonstration du site Boutique Restaurant">
+      <div class="container">
+        <ul class="projects" role="list">
+          <!-- Démonstration : restaurant (copie locale dans demos/) -->
+          <li class="project project--featured project--flip glass-border" data-project>
+            <div class="project__visual">
+              <div class="browser">
+                <div class="browser__screen">
+                  <iframe class="browser__frame" src="demos/boutique-restaurant/"
+                          title="Site de démonstration Boutique Restaurant, à faire défiler"
+                          loading="lazy"></iframe>
+                </div>
+              </div>
+              <p class="browser__hint">Faites défiler la démo directement ici.</p>
+            </div>
+
+            <div class="project__body">
+              <h2 class="project__title">Boutique Restaurant</h2>
+              <p class="badge">Projet de démonstration</p>
+              <p class="project__text">
+                Un site one-page pour un restaurant de cuisine du Sud à Vence : l’envie de venir
+                dès la première photo, la carte, les horaires et une table réservée en quelques
+                secondes. Le restaurant est fictif : ce n’est pas un client.
+              </p>
+              <ul class="project__features" role="list">
+                <li>Diaporama photo plein écran à l’accueil</li>
+                <li>Carte des plats avec les prix</li>
+                <li>Horaires, adresse et accès</li>
+                <li>Réservation de table : jour, heure et nombre de personnes</li>
+                <li>Adapté au mobile</li>
+              </ul>
+              <ul class="tags" role="list" aria-label="Catégories">
+                <li>Restauration</li>
+                <li>Site vitrine</li>
+                <li>Réservation</li>
+              </ul>
+              <a class="btn btn--ghost project__cta" href="demos/boutique-restaurant/"
+                 target="_blank" rel="noopener">
+                Voir la démo
+                <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                <span class="visually-hidden">(s’ouvre dans un nouvel onglet)</span>
+              </a>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <section class="section pillars" id="apports" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="eyebrow">Pourquoi ce site</p>
+          <h2 class="section-title" id="why-title">Ce que ce site apporte à un restaurant</h2>
+        </header>
+        <ul class="pillars__grid pillars__grid--3" role="list">
+          <li class="pillar">
+            <h3 class="pillar__title">Montrer l’assiette</h3>
+            <p>Un diaporama plein écran met en valeur les plats et la salle : le client sait tout de suite à quoi s’attendre.</p>
+          </li>
+          <li class="pillar">
+            <h3 class="pillar__title">Répondre aux questions avant qu’elles arrivent</h3>
+            <p>Carte avec les prix, horaires, adresse et accès sont au même endroit : moins d’appels pour des informations simples.</p>
+          </li>
+          <li class="pillar">
+            <h3 class="pillar__title">Remplir les tables</h3>
+            <p>La réservation demande le jour, l’heure et le nombre de personnes : la demande arrive complète, prête à être confirmée.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section projects-teaser" id="autres" aria-labelledby="others-title">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="eyebrow">Réalisations</p>
+          <h2 class="section-title" id="others-title">Les autres démonstrations</h2>
+        </header>
+        <ul class="teaser teaser--2" role="list">
+          <li class="teaser__card">
+            <a class="teaser__link" href="creation-site-hotel.html">
+              <span class="teaser__visual"><img src="assets/img/maison-azur-apercu-960.webp" width="960" height="540" loading="lazy" decoding="async" alt=""></span>
+              <span class="teaser__body"><span class="teaser__tag">Hôtellerie</span><span class="teaser__title">Hôtel Maison Azur</span></span>
+            </a>
+          </li>
+          <li class="teaser__card">
+            <a class="teaser__link" href="creation-site-barbier.html">
+              <span class="teaser__visual teaser__visual--barber" aria-hidden="true"><span>Barber<br>Shop</span></span>
+              <span class="teaser__body"><span class="teaser__tag">Barbier</span><span class="teaser__title">Barber Shop</span></span>
+            </a>
+          </li>
+        </ul>
+        <p class="teaser__more"><a class="btn btn--ghost" href="realisations.html#demo-chatbot">Voir aussi l’assistant en action</a></p>
+      </div>
+    </section>
+
+    <section class="section cta-band" aria-labelledby="cta-title">
+      <div class="container cta-band__inner">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title" id="cta-title">Un site comme celui-ci pour votre restaurant ?</h2>
+          <p class="section-lead">Premier échange sans engagement : je viens vous voir dans votre établissement, partout dans les Alpes-Maritimes.</p>
+        </div>
+        <div class="cta-band__actions">
+          <a class="btn btn--primary" href="devis.html?metier=restaurant">Demander un devis</a>
+          <a class="btn btn--ghost" href="tel:+33750414068">07 50 41 40 68</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       7. PIED DE PAGE
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="brand" href="index.html" aria-label="Kyan Digital, retour à l'accueil">
+          <span class="brand__mark brand__mark--foot"><img class="brand__mono" src="assets/logo/kyan-digital-monogramme-fond-sombre.svg" width="46" height="48" alt=""><span class="brand__name">Kyan <span>Digital</span></span></span>
+        </a>
+        <p>Sites web, chatbots et automatisations pour les hôtels, les agences immobilières et les restaurants.</p>
+        <p class="site-footer__call">
+          <span>Une question ?</span>
+          <a href="tel:+33750414068">07 50 41 40 68</a>
+        </p>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Plan du site">
+        <p class="site-footer__title">Services</p>
+        <ul role="list">
+          <li><a href="services.html">Création de sites web</a></li>
+          <li><a href="realisations.html#demo-chatbot">Chatbots et assistants</a></li>
+          <li><a href="services.html">Automatisations</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="devis.html">Demander un devis</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__zones">
+        <p class="site-footer__title">Zones d’intervention</p>
+        <p>Mouans-Sartoux, Cannes, Mougins, Grasse, Antibes, Nice et tout le département des Alpes-Maritimes.</p>
+      </div>
+
+      <div class="site-footer__legal">
+        <p>© 2026 Kyan Digital, Tayeb Nemri, Mouans-Sartoux</p>
+        <ul role="list">
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="confidentialite.html">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       ASSISTANT (bulle de discussion)
+       data-endpoint : l'adresse de la fonction serveur (dossier azur-digital-assistant,
+       déployée sur Cloudflare). Vide = l'assistant propose le téléphone et le formulaire.
+       ========================================================= -->
+  <!-- Fonction de l'assistant en ligne sur Cloudflare (dossier azur-digital-assistant, « npm run deploy »).
+       Le vrai domaine du site doit figurer dans ALLOWED_ORIGINS (wrangler.toml), sinon l'assistant refuse de répondre. -->
+  <div class="assistant" data-endpoint="https://azur-digital-assistant.tayebnemri2.workers.dev/">
+    <button class="assistant__launcher" type="button" aria-expanded="false" aria-controls="assistant-panel">
+      <span class="assistant__launcher-face"><svg class="robot" viewBox="0 0 24 24" aria-hidden="true"><path class="robot__line" d="M12 5.5V3.8M2.8 11v3.4M21.2 11v3.4M10 15.6h4"/><circle class="robot__line" cx="12" cy="2.9" r="1"/><rect class="robot__line" x="4.6" y="5.6" width="14.8" height="12.6" rx="3.2"/><g class="robot__eyes"><circle cx="9.2" cy="11.4" r="1.45"/><circle cx="14.8" cy="11.4" r="1.45"/></g></svg></span>
+      <span class="assistant__launcher-label">Assistant</span>
+    </button>
+    <section class="assistant__panel" id="assistant-panel" role="dialog" aria-label="Assistant Kyan Digital" hidden>
+      <header class="assistant__head">
+        <div class="assistant__id">
+          <span class="assistant__avatar assistant__avatar--lg"><svg class="robot" viewBox="0 0 24 24" aria-hidden="true"><path class="robot__line" d="M12 5.5V3.8M2.8 11v3.4M21.2 11v3.4M10 15.6h4"/><circle class="robot__line" cx="12" cy="2.9" r="1"/><rect class="robot__line" x="4.6" y="5.6" width="14.8" height="12.6" rx="3.2"/><g class="robot__eyes"><circle cx="9.2" cy="11.4" r="1.45"/><circle cx="14.8" cy="11.4" r="1.45"/></g></svg></span>
+          <div>
+            <p class="assistant__title">Assistant Kyan Digital</p>
+            <p class="assistant__status"><span class="assistant__dot" aria-hidden="true"></span>En ligne, répond en quelques secondes</p>
+          </div>
+        </div>
+        <button class="assistant__close" type="button" aria-label="Fermer l'assistant">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </header>
+      <!-- Le message d'accueil s'écrit à la première ouverture (main.js) -->
+      <ol class="assistant__log" role="log" aria-live="polite"></ol>
+      <template id="assistant-robot"><svg class="robot" viewBox="0 0 24 24" aria-hidden="true"><path class="robot__line" d="M12 5.5V3.8M2.8 11v3.4M21.2 11v3.4M10 15.6h4"/><circle class="robot__line" cx="12" cy="2.9" r="1"/><rect class="robot__line" x="4.6" y="5.6" width="14.8" height="12.6" rx="3.2"/><g class="robot__eyes"><circle cx="9.2" cy="11.4" r="1.45"/><circle cx="14.8" cy="11.4" r="1.45"/></g></svg></template>
+      <form class="assistant__form">
+        <label class="visually-hidden" for="assistant-input">Votre message</label>
+        <textarea id="assistant-input" rows="1" maxlength="800" placeholder="Écrivez votre question…" required></textarea>
+        <button class="assistant__send" type="submit" aria-label="Envoyer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+      <p class="assistant__note">Assistant automatique : il peut se tromper. Vos messages sont traités par Anthropic, voir la <a href="confidentialite.html">confidentialité</a>.</p>
+    </section>
+  </div>
+</body>
+</html>

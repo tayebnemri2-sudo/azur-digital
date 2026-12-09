@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===== Référencement ===== -->
+  <title>Sites web, chatbots et automatisations | Kyan Digital</title>
+  <meta name="description" content="Création de sites web sur mesure, chatbots qui répondent 24 h/24 et automatisations pour les hôtels, restaurants et commerces des Alpes-Maritimes.">
+  <!-- APERÇU de la nouvelle version : non indexé tant qu'il n'est pas validé -->
+  <link rel="canonical" href="https://kyandigital.fr/services">
+  <meta name="theme-color" content="#02071D">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Partage (Open Graph, X/Twitter) : image 1200 × 630 -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Kyan Digital">
+  <meta property="og:title" content="Sites web, chatbots et automatisations | Kyan Digital">
+  <meta property="og:description" content="Création de sites web sur mesure, chatbots qui répondent 24 h/24 et automatisations pour les hôtels, restaurants et commerces des Alpes-Maritimes.">
+  <meta property="og:url" content="https://kyandigital.fr/services">
+  <meta property="og:image" content="https://kyandigital.fr/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kyan Digital : sites web, chatbots et automatisations, Mouans-Sartoux, Alpes-Maritimes">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Connexions ouvertes à l'avance vers les serveurs utilisés plus bas (gagne ~100-300 ms sur mobile) -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="dns-prefetch" href="https://assets.mixkit.co">
+  <link rel="dns-prefetch" href="https://tayebnemri2-sudo.github.io">
+
+  <!-- Polices : Ubuntu (titres) + Geist (texte), Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Ubuntu:wght@400;500;700&display=swap">
+
+  <link rel="stylesheet" href="style.css?v=delais">
+
+  <!-- Défilement doux (Lenis), différé : sans lui, le défilement natif prend le relais -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js" defer></script>
+  <script src="main.js?v=neige" defer></script>
+
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://kyandigital.fr/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://kyandigital.fr/services"}]}
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- =========================================================
+       EN-TÊTE — bandeau sable, filet au défilement
+       ========================================================= -->
+  <header class="site-header" data-state="top">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="Kyan Digital, retour à l'accueil">
+        <picture>
+          <span class="brand__mark"><img class="brand__mono" src="assets/logo/kyan-digital-monogramme-fond-sombre.svg" width="46" height="48" alt=""><span class="brand__name">Kyan <span>Digital</span></span><span class="brand__noel" aria-hidden="true" hidden><svg viewBox="0 0 20 24" width="20" height="24"><path class="noel__star" d="M10 0.5L11.2 3.1L14 3.4L11.9 5.3L12.5 8L10 6.6L7.5 8L8.1 5.3L6 3.4L8.8 3.1Z" fill="#F2C14E"/><path d="M10 6L15.5 13H12.5L17 18.5H3L7.5 13H4.5Z" fill="#3FA66B"/><rect x="8.6" y="18.5" width="2.8" height="4" fill="#8A6A4A"/><circle class="noel__boule" cx="8.6" cy="12" r="1" fill="#6BCBF7"/><circle class="noel__boule" cx="11.8" cy="16" r="1" fill="#F2C14E"/></svg></span></span>
+        </picture>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul role="list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="methode.html">Méthode</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="btn btn--small btn--primary" href="devis.html"><span class="only-wide">Demander un devis</span><span class="only-narrow">Devis</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="visually-hidden">Menu</span>
+          <span class="menu-toggle__icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu mobile -->
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Navigation mobile">
+      <ul role="list">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="realisations.html">Réalisations</a></li>
+        <li><a href="methode.html">Méthode</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="devis.html">Demander un devis</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main id="contenu">
+
+    <section class="page-hero" id="top" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="crumbs" aria-label="Fil d’Ariane"><a href="index.html">Accueil</a> <span aria-hidden="true">/</span> <span aria-current="page">Services</span></nav>
+        <p class="eyebrow">Services</p>
+        <h1 class="page-hero__title" id="page-title">Sites web, chatbots et automatisations</h1>
+        <p class="page-hero__lead">Trois services pensés ensemble pour les établissements des Alpes-Maritimes : être trouvé, répondre vite et gagner du temps.</p>
+      </div>
+    </section>
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 class="section-title" id="services-title">
+            Trois leviers pour gagner des clients et du temps.
+          </h2>
+          <p class="section-lead">
+            Un site qui donne envie, un assistant qui répond à toute heure, des tâches qui se font
+            toutes seules. Chaque solution est pensée pour votre métier, pas pour un modèle générique.
+          </p>
+        </header>
+
+        <ul class="cards" role="list">
+          <!-- Carte 1 -->
+          <li class="card" data-card>
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/><path d="m10 13-2 2 2 2M14 13l2 2-2 2"/></svg>
+            </div>
+            <h3 class="card__title">Sites web sur mesure</h3>
+            <p class="card__text">
+              Création de site web pour hôtel, agence immobilière ou restaurant : rapide, élégant,
+              bien référencé et pensé pour transformer les visiteurs en réservations et en demandes.
+            </p>
+            <ul class="card__list" role="list">
+              <li>Design unique, adapté au mobile</li>
+              <li>Réservation ou prise de contact en direct</li>
+              <li>Référencement Google soigné</li>
+            </ul>
+          </li>
+
+          <!-- Carte 2 -->
+          <li class="card" data-card>
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg>
+            </div>
+            <h3 class="card__title">Chatbots &amp; réponses automatiques</h3>
+            <p class="card__text">
+              Un chatbot pour agence immobilière qui qualifie les acheteurs, un assistant qui renseigne
+              les clients de votre hôtel ou de votre restaurant 24 h/24, avec votre ton et vos informations.
+            </p>
+            <ul class="card__list" role="list">
+              <li>Réponses instantanées, jour et nuit</li>
+              <li>Questions fréquentes, disponibilités, horaires</li>
+              <li>Transmission des demandes importantes</li>
+            </ul>
+          </li>
+
+          <!-- Carte 3 -->
+          <li class="card" data-card>
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 7h10M4 12h6M4 17h10"/><circle cx="18" cy="7" r="2"/><circle cx="14" cy="12" r="2"/><circle cx="18" cy="17" r="2"/></svg>
+            </div>
+            <h3 class="card__title">Automatisations pour gagner du temps</h3>
+            <p class="card__text">
+              Suivi des contacts, relances, confirmations et rappels : les tâches répétitives
+              s’exécutent seules et vos outils se parlent. Vous vous concentrez sur vos clients.
+            </p>
+            <ul class="card__list" role="list">
+              <li>Suivi des contacts et relances automatiques</li>
+              <li>Confirmations et rappels envoyés seuls</li>
+              <li>Connexion à vos outils existants</li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="services__cta">
+          <p>Un besoin précis ? Parlons-en, sans engagement.</p>
+          <a class="btn btn--ghost" href="devis.html">Décrire mon projet</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-band" aria-labelledby="cta-title">
+      <div class="container cta-band__inner">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title" id="cta-title">Un projet de site ou d’assistant ?</h2>
+          <p class="section-lead">Premier échange sans engagement, chez vous ou par téléphone. Vous recevez un devis clair avant de commencer.</p>
+        </div>
+        <div class="cta-band__actions">
+          <a class="btn btn--primary" href="devis.html">Demander un devis</a>
+          <a class="btn btn--ghost" href="tel:+33750414068">07 50 41 40 68</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       7. PIED DE PAGE
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="brand" href="index.html" aria-label="Kyan Digital, retour à l'accueil">
+          <span class="brand__mark brand__mark--foot"><img class="brand__mono" src="assets/logo/kyan-digital-monogramme-fond-sombre.svg" width="46" height="48" alt=""><span class="brand__name">Kyan <span>Digital</span></span></span>
+        </a>
+        <p>Sites web, chatbots et automatisations pour les hôtels, les agences immobilières et les restaurants.</p>
+        <p class="site-footer__call">
+          <span>Une question ?</span>
+          <a href="tel:+33750414068">07 50 41 40 68</a>
+        </p>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Plan du site">
+        <p class="site-footer__title">Services</p>
+        <ul role="list">
+          <li><a href="services.html">Création de sites web</a></li>
+          <li><a href="realisations.html#demo-chatbot">Chatbots et assistants</a></li>
+          <li><a href="services.html">Automatisations</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="devis.html">Demander un devis</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__zones">
+        <p class="site-footer__title">Zones d’intervention</p>
+        <p>Mouans-Sartoux, Cannes, Mougins, Grasse, Antibes, Nice et tout le département des Alpes-Maritimes.</p>
+      </div>
+
+      <div class="site-footer__legal">
+        <p>© 2026 Kyan Digital, Tayeb Nemri, Mouans-Sartoux</p>
+        <ul role="list">
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="confidentialite.html">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       ASSISTANT (bulle de discussion)
+       data-endpoint : l'adresse de la fonction serveur (dossier azur-digital-assistant,
+       déployée sur Cloudflare). Vide = l'assistant propose le téléphone et le formulaire.
+       ========================================================= -->
+  <!-- Fonction de l'assistant en ligne sur Cloudflare (dossier azur-digital-assistant, « npm run deploy »).
+       Le vrai domaine du site doit figurer dans ALLOWED_ORIGINS (wrangler.toml), sinon l'assistant refuse de répondre. -->
+  <div class="assistant" data-endpoint="https://azur-digital-assistant.tayebnemri2.workers.dev/">
+    <button class="assistant__launcher" type="button" aria-expanded="false" aria-controls="assistant-panel">
+      <span class="assistant__launcher-face"><svg class="robot" viewBox="0 0 24 24" aria-hidden="true"><path class="robot__line" d="M12 5.5V3.8M2.8 11v3.4M21.2 11v3.4M10 15.6h4"/><circle class="robot__line" cx="12" cy="2.9" r="1"/><rect class="robot__line" x="4.6" y="5.6" width="14.8" height="12.6" rx="3.2"/><g class="robot__eyes"><circle cx="9.2" cy="11.4" r="1.45"/><circle cx="14.8" cy="11.4" r="1.45"/></g></svg></span>
+      <span class="assistant__launcher-label">Assistant</span>
+    </button>
+    <section class="assistant__panel" id="assistant-panel" role="dialog" aria-label="Assistant Kyan Digital" hidden>
+      <header class="assistant__head">
+        <div class="assistant__id">
+          <span class="assistant__avatar assistant__avatar--lg"><svg class="robot" viewBox="0 0 24 24" aria-hidden="true"><path class="robot__line" d="M12 5.5V3.8M2.8 11v3.4M21.2 11v3.4M10 15.6h4"/><circle class="robot__line" cx="12" cy="2.9" r="1"/><rect class="robot__line" x="4.6" y="5.6" width="14.8" height="12.6" rx="3.2"/><g class="robot__eyes"><circle cx="9.2" cy="11.4" r="1.45"/><circle cx="14.8" cy="11.4" r="1.45"/></g></svg></span>
+          <div>
+            <p class="assistant__title">Assistant Kyan Digital</p>
+            <p class="assistant__status"><span class="assistant__dot" aria-hidden="true"></span>En ligne, répond en quelques secondes</p>
+          </div>
+        </div>
+        <button class="assistant__close" type="button" aria-label="Fermer l'assistant">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </header>
+      <!-- Le message d'accueil s'écrit à la première ouverture (main.js) -->
+      <ol class="assistant__log" role="log" aria-live="polite"></ol>
+      <template id="assistant-robot"><svg class="robot" viewBox="0 0 24 24" aria-hidden="true"><path class="robot__line" d="M12 5.5V3.8M2.8 11v3.4M21.2 11v3.4M10 15.6h4"/><circle class="robot__line" cx="12" cy="2.9" r="1"/><rect class="robot__line" x="4.6" y="5.6" width="14.8" height="12.6" rx="3.2"/><g class="robot__eyes"><circle cx="9.2" cy="11.4" r="1.45"/><circle cx="14.8" cy="11.4" r="1.45"/></g></svg></template>
+      <form class="assistant__form">
+        <label class="visually-hidden" for="assistant-input">Votre message</label>
+        <textarea id="assistant-input" rows="1" maxlength="800" placeholder="Écrivez votre question…" required></textarea>
+        <button class="assistant__send" type="submit" aria-label="Envoyer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+      <p class="assistant__note">Assistant automatique : il peut se tromper. Vos messages sont traités par Anthropic, voir la <a href="confidentialite.html">confidentialité</a>.</p>
+    </section>
+  </div>
+</body>
+</html>
